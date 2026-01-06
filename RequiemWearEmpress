@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Marca de Ropa</title>
+    <style>
+        /* Reset básico y estilos generales */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; color: #333; background: #fff; line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #fff;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+        .logo { font-size: 24px; font-weight: bold; }
+        nav ul { list-style: none; display: flex; gap: 30px; }
+        nav a { font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #999; }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            background: url('https://source.unsplash.com/random/1600x900/?fashion') no-repeat center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .hero h1 { font-size: 60px; margin-bottom: 20px; }
+        .hero p { font-size: 24px; }
+
+        /* Productos */
+        .products {
+            padding: 100px 50px;
+            text-align: center;
+        }
+        .products h2 { font-size: 40px; margin-bottom: 50px; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .product {
+            background: #f9f9f9;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+        .product:hover { transform: translateY(-10px); }
+        .product img { margin-bottom: 20px; }
+        .product h3 { font-size: 20px; margin-bottom: 10px; }
+        .product p { font-weight: bold; }
+
+        /* Sobre */
+        .about {
+            padding: 100px 50px;
+            background: #f0f0f0;
+            text-align: center;
+        }
+        .about h2 { font-size: 40px; margin-bottom: 30px; }
+
+        /* Footer */
+        footer {
+            padding: 50px;
+            background: #111;
+            color: #fff;
+            text-align: center;
+        }
+        footer a { margin: 0 10px; color: #ccc; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">TU MARCA</div>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Colección</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Tu Marca de Ropa</h1>
+        <p>Estilo minimalista, calidad premium</p>
+    </section>
+
+    <section class="products">
+        <h2>Nueva Colección</h2>
+        <div class="grid">
+            <div class="product">
+                <img src="https://source.unsplash.com/random/400x500/?shirt" alt="Camisa">
+                <h3>Camisa Essential</h3>
+                <p>$49.99</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/random/400x500/?pants" alt="Pantalón">
+                <h3>Pantalón Moderno</h3>
+                <p>$79.99</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/random/400x500/?jacket" alt="Chaqueta">
+                <h3>Chaqueta Urban</h3>
+                <p>$129.99</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>Sobre Nosotros</h2>
+        <p>Somos una marca dedicada a crear ropa cómoda, sostenible y con diseño atemporal. Cada prenda está pensada para durar y acompañarte en tu día a día.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Tu Marca de Ropa. Todos los derechos reservados.</p>
+        <div>
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a> |
+            <a href="#">Contacto: info@tumarca.com</a>
+        </div>
+    </footer>
+
+</body>
+</html>
